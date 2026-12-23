@@ -10,14 +10,14 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
-      Pages: write
+      pages: write
       id-token: write
     steps:
       - name: Checkout code
-        uses: actions/Checkout@4
+        uses: actions/checkout@v4
 
       - name: Deploy to Github Pages
-        uses: peaceiris/actions-gh--Pages@v4
+        uses: peaceiris/actions-gh--pages@v4
         with: 
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./
